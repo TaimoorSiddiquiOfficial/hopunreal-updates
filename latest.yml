@@ -1,0 +1,7 @@
+version: 0.1.20
+files:
+  - url: https://github.com/TaimoorSiddiquiOfficial/hopunreal-updates/releases/download/v0.1.20/HopUnreal.Studio.Setup.0.1.20.exe
+    sha512: QCyCduZvMDLs+x+NA/hzehBZsvsiObQh8MHLFpJx17Kj3yfNLWFWMFat1vXezTCbor65OisGyuNNwtKJo+KA5w==
+path: HopUnreal.Studio.Setup.0.1.20.exe
+sha512: QCyCduZvMDLs+x+NA/hzehBZsvsiObQh8MHLFpJx17Kj3yfNLWFWMFat1vXezTCbor65OisGyuNNwtKJo+KA5w==
+releaseDate: '2026-12-14T19:35:51.900Z'
