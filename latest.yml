@@ -1,0 +1,7 @@
+version: 0.1.24
+files:
+  - url: https://github.com/TaimoorSiddiquiOfficial/hopunreal-updates/releases/download/v0.1.24/HopUnreal.Studio.Setup.0.1.24.exe
+    sha512: M38FUK7wpymfGdpD6PF2YX3kWXefLVCz+1Kd9gU9EsmO760XBYpGuDWnjuNEL5ISUFHQq7JOAmvNRNnULakVgg==
+path: HopUnreal.Studio.Setup.0.1.24.exe
+sha512: M38FUK7wpymfGdpD6PF2YX3kWXefLVCz+1Kd9gU9EsmO760XBYpGuDWnjuNEL5ISUFHQq7JOAmvNRNnULakVgg==
+releaseDate: '2026-12-15T00:19:34.977Z'
