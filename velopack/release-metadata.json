@@ -1,0 +1,25 @@
+{
+  "version": "0.1.42",
+  "tag": "v0.1.42-vpk",
+  "lane": "velopack",
+  "channel": "stable",
+  "commit": "f07c31d34d4515d11e1d2a8f7774baf00e0406c5",
+  "timestamp": "2026-12-16T11:05:21.719482+00:00",
+  "artifacts": {
+    "HopUnrealStudio-0.1.42-stable-full.nupkg": {
+      "size": 272492139,
+      "sha1": "D3A03D8CE3A1FD0ECC34E9EF3BCC0A8AA9D19FEE",
+      "sha256": "5E9D96B3DCD75A9334ACF9463B9F3392B6970E70EF1FF1C045F529453E32FBA4"
+    },
+    "HopUnrealStudio-stable-Setup.exe": {
+      "size": 280006251,
+      "sha1": "970044F1DA47F375C8C6849C2047A50B33E633B4",
+      "sha256": "FF02FA43C75D1FECC2146F83C28C47BEE2678E74DF48C1440CEB124EF36E8245"
+    },
+    "HopUnrealStudio-stable-Portable.zip": {
+      "size": 272490850,
+      "sha1": "057EFD5640C6945EC63A909EC5FA08E0F601A2EB",
+      "sha256": "F29DD288BFD01A2630D1BC9B9A500B152DD65A54554C6062FF442DBBE8C5E96D"
+    }
+  }
+}
