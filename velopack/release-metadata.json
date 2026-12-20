@@ -1,25 +1,30 @@
 {
-  "version": "0.1.46",
-  "tag": "v0.1.46-vpk",
+  "version": "0.1.47",
+  "tag": "v0.1.47-vpk",
   "lane": "velopack",
   "channel": "stable",
-  "commit": "9e4d05a5f225c63d4069560b3d9bab9798725216",
-  "timestamp": "2026-12-17T18:29:29.652Z",
+  "commit": "a9eb8cd4eca465f502f8284781aa3685ed69f871",
+  "timestamp": "2026-12-20T14:35:19.2862021Z",
   "artifacts": {
-    "HopUnrealStudio-0.1.46-stable-full.nupkg": {
-      "size": 271307552,
-      "sha1": "BDEFFB0426E42A9EDC4B33C81F067EDEFAB0A0F6",
-      "sha256": "391528BF7AF98347634D3982F32DFED32865510F11679DDE28B4646F7A2A8032"
+    "HopUnrealStudio-0.1.47-stable-full.nupkg": {
+      "size": 273778319,
+      "sha1": "5A5AA3CDC0CD01D7564775208192765B42081B30",
+      "sha256": "E8C4628B54B432A00869FC9B47774532D9884E583A967AFCFE8567706A7FBE2E"
     },
     "HopUnrealStudio-stable-Setup.exe": {
-      "size": 278821664,
-      "sha1": "F048298229457126CD574E798A76696D06A3D454",
-      "sha256": "04CD63B221809D8BB2ACB7D7E0E5AA6096F3218A9305BBA0FED543D2407794B2"
+      "size": 281292431,
+      "sha1": "5F9E87B5F6C9FD078702E37DD70B656B93EED09B",
+      "sha256": "ED002284F261DA4F65980283EFDB50019EBAEB57261D0E21CAF4DCC5B512E0B8"
     },
     "HopUnrealStudio-stable-Portable.zip": {
-      "size": 271306310,
-      "sha1": "9F6A8C1999D8A2A7BBA12688E31CCCA9361B7978",
-      "sha256": "836CCD949B693D8D0A573A76B3DCA397FE761A2653A85A63F8E8E2ADB69DE52F"
+      "size": 273777077,
+      "sha1": "7C97CE87F51DD560CC6814C555001EE15C61C45E",
+      "sha256": "1993549744AA9A24BBD0BE2A7FA9F4549091A96BF773CA94AD7DAD6B72D4A5EC"
     }
+  },
+  "sha256s": {
+    "HopUnrealStudio-0.1.47-stable-full.nupkg": "e8c4628b54b432a00869fc9b47774532d9884e583a967afcfe8567706a7fbe2e",
+    "HopUnrealStudio-stable-Setup.exe": "ed002284f261da4f65980283efdb50019ebaeb57261d0e21caf4dcc5b512e0b8",
+    "HopUnrealStudio-stable-Portable.zip": "1993549744aa9a24bbd0be2a7fa9f4549091a96bf773ca94ad7dad6b72d4a5ec"
   }
 }
