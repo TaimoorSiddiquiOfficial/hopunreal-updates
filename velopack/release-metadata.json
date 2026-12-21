@@ -1,30 +1,30 @@
 {
-  "version": "0.1.47",
-  "tag": "v0.1.47-vpk",
+  "version": "0.1.48",
+  "tag": "v0.1.48-vpk",
   "lane": "velopack",
   "channel": "stable",
-  "commit": "521c7c5fe26a3ef7fa07e1249c69ebdb77512c8c",
-  "timestamp": "2026-12-20T15:10:24.1792628Z",
+  "commit": "50b30b8e8176ba565886828335be0bd9c9502865",
+  "timestamp": "2026-12-21T14:11:43.6342055Z",
   "artifacts": {
-    "HopUnrealStudio-0.1.47-stable-full.nupkg": {
-      "size": 273778311,
-      "sha1": "FC0D21D2D6A56AC8C90218175A52E9363B9DEEF0",
-      "sha256": "374830FFDCCBFAA9EFD7CE279EFDFC0540C38B0607473D5B4EB18BE01A2D56CF"
+    "HopUnrealStudio-0.1.48-stable-full.nupkg": {
+      "size": 273898652,
+      "sha1": "91C2DD563DAC2169A1670307EE25B2463B0E82CE",
+      "sha256": "6CFAA66072755D809FBB49BBCD7C416CBC96521C2D5B2E256A6E07A19D38DDAE"
     },
     "HopUnrealStudio-stable-Setup.exe": {
-      "size": 281292423,
-      "sha1": "91A8B003E0256B45FF1EF150DF59A74BFF0B0809",
-      "sha256": "8FF3D67DD8D7F84412A4B4985EE7E715F6E26532EA5D460C7D555AB429C243C0"
+      "size": 281412764,
+      "sha1": "2D0D1213B7C3CA94C001750F5CF7C7AAEDB5A53A",
+      "sha256": "127391F65F81F4074194E9C665A880E9FEC71A6DE8ED8C1426BE1323BD74CBFA"
     },
     "HopUnrealStudio-stable-Portable.zip": {
-      "size": 273777069,
-      "sha1": "DEF4662A87CEB3BD54BA476972883D5B0BA8484C",
-      "sha256": "4300C2667220BEDB8ECBC6005F67BD847EF8A242BF74919E60BB256431CE8EE4"
+      "size": 273897410,
+      "sha1": "B4FEBE2801DB3CF50E053C1AA9CA1D2B542EBBB8",
+      "sha256": "510BFAE8B16DE527FA03EB65631334AA49F2AFA8A25D89FD0F66D6B05D1BE087"
     }
   },
   "sha256s": {
-    "HopUnrealStudio-0.1.47-stable-full.nupkg": "374830ffdccbfaa9efd7ce279efdfc0540c38b0607473d5b4eb18be01a2d56cf",
-    "HopUnrealStudio-stable-Setup.exe": "8ff3d67dd8d7f84412a4b4985ee7e715f6e26532ea5d460c7d555ab429c243c0",
-    "HopUnrealStudio-stable-Portable.zip": "4300c2667220bedb8ecbc6005f67bd847ef8a242bf74919e60bb256431ce8ee4"
+    "HopUnrealStudio-0.1.48-stable-full.nupkg": "6cfaa66072755d809fbb49bbcd7c416cbc96521c2d5b2e256a6e07a19d38ddae",
+    "HopUnrealStudio-stable-Setup.exe": "127391f65f81f4074194e9c665a880e9fec71a6de8ed8c1426be1323bd74cbfa",
+    "HopUnrealStudio-stable-Portable.zip": "510bfae8b16de527fa03eb65631334aa49f2afa8a25d89fd0f66d6b05d1be087"
   }
 }
